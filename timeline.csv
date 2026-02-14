@@ -1,0 +1,31 @@
+crop_name,season,sowing_start,sowing_end,harvest_start,harvest_end,crop_duration_days,water_requirement_mm,irrigation_interval_days,drought_tolerance,common_pests,common_diseases
+rice,Kharif,June,July,September,November,110,1250,7-10,low,Brown planthopper;Stem borer,Blast;Bacterial leaf blight
+wheat,Rabi,October,November,March,April,120,500,15-20,medium,Aphids;Armyworm,Rusts;Fusarium wilt
+maize,Kharif,June,July,September,October,100,500,10-15,medium,Stem borer;Shoot fly,Leaf blight
+cotton,Kharif,June,July,December,January,160,700,10-12,medium,Bollworm;Whitefly,Leaf curl;Wilt
+sugarcane,Perennial,January,March,December,February,360,2000,10,low,Early shoot borer,Red rot;Smut
+banana,Perennial,June,July,December,January,330,1800,7,low,Rhizome weevil,Panama wilt
+mango,Perennial,June,July,April,June,300,900,15,medium,Hoppers;Mealybug,Powdery mildew;Anthracnose
+grapes,Rabi,October,November,February,April,150,600,10,medium,Thrips;Mealybug,Downy mildew
+pomegranate,Perennial,June,July,January,March,200,600,12,medium,Fruit borer,Bacterial blight
+orange,Perennial,June,July,December,February,240,800,12,medium,Citrus psylla,Canker
+papaya,Perennial,June,July,October,December,210,1000,8,low,Aphids;Whitefly,Ringspot virus
+coffee,Perennial,June,July,November,January,300,2000,12,low,Berry borer,Leaf rust
+jute,Kharif,March,April,July,August,120,1500,7,low,Hairy caterpillar,Stem rot
+soybean,Kharif,June,July,September,October,85,320,12,medium,Pod borer,Root rot
+groundnut,Kharif,June,July,October,November,105,510,12,medium,Aphids,Leaf spot
+chickpea,Rabi,October,November,February,March,100,350,15,high,Pod borer,Fusarium wilt
+lentil,Rabi,October,November,February,March,100,300,15,high,Aphids,Rust
+blackgram,Kharif,June,July,September,October,80,300,12,medium,Pod borer,Leaf crinkle
+mungbean,Kharif,June,July,September,October,75,280,10,medium,Thrips,YMV
+kidneybeans,Kharif,June,July,September,October,90,400,12,medium,Pod borer,Anthracnose
+pigeonpeas,Kharif,June,July,December,January,180,600,15,high,Pod fly,Wilt
+mothbeans,Kharif,June,July,September,October,70,250,15,high,Aphids,Leaf spot
+jowar,Kharif,June,July,October,November,110,450,15,high,Shoot fly,Grain mold
+bajra,Kharif,June,July,September,October,90,350,15,high,Shoot fly,Downy mildew
+onion,Rabi,October,November,February,March,120,400,10,medium,Thrips,Purple blotch
+tomato,Rabi,October,November,January,March,120,700,7,low,Fruit borer,Early blight
+watermelon,Zaid,January,February,April,May,90,500,7,low,Red beetle,Anthracnose
+muskmelon,Zaid,January,February,April,May,85,480,7,low,Red beetle,Powdery mildew
+apple,Rabi,December,January,July,August,210,1200,15,medium,Woolly aphid,Scab
+coconut,Perennial,June,July,Year-round,Year-round,365,1800,10,medium,Rhinoceros beetle,Bud rot
